@@ -7,6 +7,8 @@ Two devices modelled in Blender to the makers' published dimensions, each with i
 | Advantech MIC-770 fanless industrial PC | 192 × 230 × 77 mm | `web/public/models/mic-770.glb` | `/mic-770` |
 | Teltonika RUT956 cellular router | 110 × 100 × 50 mm | `web/public/models/rut956.glb` | `/rut956` |
 
+Live: https://device-3d-models.vercel.app
+
 Both models are in real-world metres. Ports, pins, threads and lettering are geometry, so they stay sharp up close. Serial numbers, IMEI, passwords and the QR pattern on the labels are dummy values.
 
 ## Run the site
